@@ -58,6 +58,10 @@
   --font-mono: var(--h-font-mono);
 }
 
+/* Element defaults sit in a layer below the kit's components, so a bare
+ * `a` or `:focus-visible` rule here cannot restyle the shared masthead,
+ * buttons or chips. The order is fixed in BaseLayout's first <style>. */
+@layer base {
 * {
   box-sizing: border-box;
 }
@@ -151,6 +155,7 @@ th {
   color: var(--ink);
   font-weight: 650;
   white-space: nowrap;
+}
 }
 
 .container {
